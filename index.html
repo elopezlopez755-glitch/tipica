@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galería de Ropas Típicas de Mixtepec</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#ffdde1,#ee9ca7,#fbc2eb);
+      color:#333;
+    }
+
+    header{
+      background: linear-gradient(90deg,#ff0080,#ff8c00,#ffd700);
+      padding:25px;
+      text-align:center;
+      color:white;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    header h1{
+      font-size:3rem;
+      text-shadow:2px 2px 5px rgba(0,0,0,0.4);
+    }
+
+    header p{
+      margin-top:10px;
+      font-size:1.2rem;
+    }
+
+    .contenedor{
+      width:90%;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .galeria{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;
+    }
+
+    .tarjeta{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+      transition:0.4s;
+    }
+
+    .tarjeta:hover{
+      transform:translateY(-10px) scale(1.03);
+    }
+
+    .tarjeta img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+    }
+
+    .info{
+      padding:20px;
+    }
+
+    .info h2{
+      color:#ff0080;
+      margin-bottom:10px;
+      font-size:1.8rem;
+    }
+
+    .precio{
+      font-size:1.5rem;
+      color:#ff5722;
+      font-weight:bold;
+      margin:10px 0;
+    }
+
+    .ubicacion,
+    .contacto{
+      margin-top:8px;
+      font-size:1rem;
+      color:#555;
+    }
+
+    .boton{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 20px;
+      background:linear-gradient(90deg,#ff0080,#ff8c00);
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .boton:hover{
+      background:linear-gradient(90deg,#6a11cb,#2575fc);
+    }
+
+    footer{
+      text-align:center;
+      background:#222;
+      color:white;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* BOTON AGREGAR */
+    .agregar{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    .agregar button{
+      padding:15px 25px;
+      border:none;
+      border-radius:30px;
+      background:linear-gradient(90deg,#00c6ff,#0072ff);
+      color:white;
+      font-size:1rem;
+      cursor:pointer;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .agregar button:hover{
+      transform:scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌺 Ropas Típicas de Mixtepec 🌺</h1>
+    <p>Galería artesanal con colores hermosos y diseños tradicionales</p>
+  </header>
+
+  <div class="contenedor">
+
+    <div class="agregar">
+      <button onclick="agregarTarjeta()">➕ Agregar Nueva Ropa</button>
+    </div>
+
+    <div class="galeria" id="galeria">
+
+      <!-- TARJETA 1 -->
+      <div class="tarjeta">
+        <img src="img/corjo.jpeg" alt="Ropa típica">
+        <div class="info">
+          <h2>Corset con Flores</h2>
+          <p>Hermoso corsel con flores.</p>
+          <div class="precio">$1,200 MXN</div>
+          <div class="ubicacion">📍San Juan Mixtepec</div>
+          <div class="contacto">📞 953 174 1628</div>
+          <a href="#" class="boton">Comprar</a>
+        </div>
+      </div>
+
+      <!-- TARJETA 2 -->
+      <div class="tarjeta">
+        <img src="img/rosa.jpeg" alt="Vestido artesanal">
+        <div class="info">
+          <h2>Blusa original con Flores</h2>
+          <p>Flores de Noche Buena.</p>
+          <div class="precio">$900 MXN</div>
+          <div class="ubicacion">📍San Juan Mixtepec</div>
+          <div class="contacto">📞 953 174 1628</div>
+          <a href="#" class="boton">Comprar</a>
+        </div>
+      </div>
+
+      <!-- TARJETA 3 -->
+      <div class="tarjeta">
+        <img src="img/mon.jpeg" alt="Traje típico">
+        <div class="info">
+          <h2>Traje Tradicional Completo</h2>
+          <p>Nagua y Blusa Tradicional.</p>
+          <div class="precio">$900 MXN</div>
+          <div class="ubicacion">📍San Juan Mixtepec</div>
+          <div class="contacto">📞 953 174 1628</div>
+          <a href="#" class="boton">Comprar</a>
+        </div>
+      </div>
+      <footer>
+       <p>@2026/cultura digital2/</p>
+       
